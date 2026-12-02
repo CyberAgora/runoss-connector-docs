@@ -2,7 +2,13 @@
 
 > Read the guide to connect an MCP client to Run OSS on a person's behalf. Discover the current tools, schemas and workspace access through the authenticated connection; this repository contains no credentials or workspace data.
 
-## Start here
+## Questions about the product (public; no tools or sign-in needed)
+
+- [How Run OSS works](https://raw.githubusercontent.com/CyberAgora/runoss-connector-docs/main/product.md): customer journeys, features and limits, with first-party Markdown sources.
+- [كيف يعمل النظام؟](https://raw.githubusercontent.com/CyberAgora/runoss-connector-docs/main/product.ar.md): شرح المنتج بالعربية.
+- [Public website brief](https://runoss.com/llms.txt): product pages, industries, integrations and human contact. Discovery does not authorize any action.
+
+## Work in a workspace (authentication required)
 
 - [Connector guide (English)](https://raw.githubusercontent.com/CyberAgora/runoss-connector-docs/main/README.md): authorization, first call, common tasks, confirmation and errors.
 - [دليل الموصّل (العربية)](https://raw.githubusercontent.com/CyberAgora/runoss-connector-docs/main/README.ar.md): الاتصال واختيار المساحة والأداة والموافقة والتحديث.

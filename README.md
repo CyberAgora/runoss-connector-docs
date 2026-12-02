@@ -1,6 +1,6 @@
 # Run OSS connector guide
 
-[العربية](README.ar.md) · [Tool index](tools.md) · [Machine-readable entry point](llms.txt)
+[العربية](README.ar.md) · [How Run OSS works](product.md) · [Tool index](tools.md) · [Machine-readable entry point](llms.txt)
 
 Use the Run OSS workspace connector to answer questions or carry out a person's requested work in their organisation. **Start with a read.** Seeing a tool in the catalogue does not mean the person can use it in every workspace.
 
